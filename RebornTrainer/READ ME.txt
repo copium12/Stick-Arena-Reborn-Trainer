@@ -1,0 +1,19 @@
+Reborn Aim & Minimap — stickarena.io
+
+Close the old trainer first. Run RebornTrainer.exe (or the identical oops.exe),
+then click Open game in separate browser. Use the Reborn browser it opens.
+Microsoft Edge is required. Sign in normally or use the game's own guest option.
+
+E toggles packet aim; the checkbox also works. Your mouse and visible gun remain
+manual. Click to shoot normally; there is no autofire. Aim uses the closest
+active, living, unprotected enemy within the weapon geometry bound and with a
+clear received map path. With aim enabled, an attack with no eligible clear
+target is not sent. Turn aim off for completely normal manual shots.
+
+The separate minimap shows received player names and positions. It does not
+discover players the game server has not sent. Server rules remain in force.
+
+This version targets Reborn's binary protocol. Older trainer builds do not
+include all current room-entry handlers.
+No website/server files, game accounts, saved maps or live databases are changed.
+See the included verification report for the exact test scope and limitations.

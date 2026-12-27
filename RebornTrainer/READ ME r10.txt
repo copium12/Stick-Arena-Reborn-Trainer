@@ -1,0 +1,21 @@
+Reborn trainer r10 — regular room entry update
+
+Close old trainers completely. Run oops-r10.exe. The window title must say r10.
+Click Open game in separate browser, then sign in and join the game there.
+E or the checkbox toggles aim. Mouse/visible gun stay manual; shots are redirected.
+No autofire. Normal server rules still apply.
+
+r10 recognizes regular public Join, Join Private and Create Game requests in
+addition to Quick Start. A new room clears the previous map; the new room map
+survives the joined-player message. Returning to lobby clears game state.
+
+The status now explains waiting for map, needing a team, protected/teammates,
+weapon range, no received opponents, or walls. If it still blocks a shot, report
+that exact r10 status and which weapon you were holding.
+
+Verified: old r9 fails the regular-entry regression; r10 passes public/private/
+create and existing Quick Start consumer tests. Actual compiled EXE regular Join
+with isolated binary packets passes native minimap, manual shot redirection and
+E synchronization. No logged-in live regular match or hit accuracy is claimed.
+
+No website, server, game account or saved map was modified.
